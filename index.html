@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos VIP</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #111;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #000;
+            border-bottom: 2px solid #444;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin: 0;
+            color: #ffd700;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 40px 20px;
+            gap: 20px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 30px;
+            width: 280px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            border-color: #ffd700;
+        }
+
+        .title {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .bronze { color: #cd7f32; }
+        .prata { color: #c0c0c0; }
+        .ouro { color: #ffd700; }
+        .diamante { color: #7df9ff; }
+
+        .price {
+            font-size: 35px;
+            margin: 15px 0;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        button {
+            background: #ffd700;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #e6c200;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+            font-size: 14px;
+            border-top: 2px solid #444;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>Planos VIP Exclusivos</h1>
+        <p>Escolha o plano ideal para você</p>
+    </header>
+
+    <div class="container">
+
+        <!-- VIP BRONZE -->
+        <div class="card">
+            <div class="title bronze">VIP Bronze</div>
+            <div class="price">R$ 9,99</div>
+            <ul>
+                <li>✔ Acesso básico</li>
+                <li>✔ Suporte padrão</li>
+                <li>✔ Vantagens iniciais</li>
+            </ul>
+            <button>Assinar Bronze</button>
+        </div>
+
+        <!-- VIP PRATA -->
+        <div class="card">
+            <div class="title prata">VIP Prata</div>
+            <div class="price">R$ 19,99</div>
+            <ul>
+                <li>✔ Tudo do Bronze</li>
+                <li>✔ Benefícios extras</li>
+                <li>✔ Suporte priorizado</li>
+            </ul>
+            <button>Assinar Prata</button>
+        </div>
+
+        <!-- VIP OURO -->
+        <div class="card">
+            <div class="title ouro">VIP Ouro</div>
+            <div class="price">R$ 39,99</div>
+            <ul>
+                <li>✔ Tudo do Prata</li>
+                <li>✔ Recursos avançados</li>
+                <li>✔ Suporte premium</li>
+            </ul>
+            <button>Assinar Ouro</button>
+        </div>
+
+        <!-- VIP DIAMANTE -->
+        <div class="card">
+            <div class="title diamante">VIP Diamante</div>
+            <div class="price">R$ 79,99</div>
+            <ul>
+                <li>✔ Tudo do Ouro</li>
+                <li>✔ Exclusividades máximas</li>
+                <li>✔ Atendimento 24h VIP</li>
+            </ul>
+            <button>Assinar Diamante</button>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 - Planos VIP | Todos os direitos reservados
+    </footer>
+
+</body>
+</html>
